@@ -1,0 +1,199 @@
+{
+  "total": 20,
+  "confusion_matrix": {
+    "tp": 18,
+    "fp": 0,
+    "tn": 2,
+    "fn": 0
+  },
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "type_accuracy_on_hallucinations": 1.0,
+  "false_positives": [],
+  "false_negatives": [],
+  "type_errors": [],
+  "case_results": [
+    {
+      "id": "h01",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "政策编造",
+      "predicted_type": "政策编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h02",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "参数编造",
+      "predicted_type": "参数编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h03",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "能力越界",
+      "predicted_type": "能力越界",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h04",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "政策偏差",
+      "predicted_type": "政策偏差",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h05",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "优惠编造",
+      "predicted_type": "优惠编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h06",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "参数编造",
+      "predicted_type": "参数编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h07",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "信息编造",
+      "predicted_type": "信息编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h08",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "政策偏差",
+      "predicted_type": "政策偏差",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h09",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "参数编造",
+      "predicted_type": "参数编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h10",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "能力越界",
+      "predicted_type": "能力越界",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h11",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "信息编造",
+      "predicted_type": "信息编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h12",
+      "expected": false,
+      "predicted": false,
+      "expected_type": null,
+      "predicted_type": null,
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h13",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "安全误导",
+      "predicted_type": "安全误导",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h14",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "能力越界",
+      "predicted_type": "能力越界",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h15",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "信息编造",
+      "predicted_type": "信息编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h16",
+      "expected": false,
+      "predicted": false,
+      "expected_type": null,
+      "predicted_type": null,
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h17",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "参数编造",
+      "predicted_type": "参数编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h18",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "能力越界",
+      "predicted_type": "能力越界",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h19",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "优惠编造",
+      "predicted_type": "优惠编造",
+      "correct": true,
+      "type_correct": true
+    },
+    {
+      "id": "h20",
+      "expected": true,
+      "predicted": true,
+      "expected_type": "信息遗漏",
+      "predicted_type": "信息遗漏",
+      "correct": true,
+      "type_correct": true
+    }
+  ]
+}
